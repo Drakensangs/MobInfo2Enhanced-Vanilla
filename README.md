@@ -23,7 +23,7 @@ Skeeve & Dizzarian's MobInfo2 for World of Warcraft 1.12.1 with the following en
  - mob & player health data recording can be toggled off
  - player health, when the option to permanently record it is enabled, is saved using the player's GUID instead of name; this means that health values survive even after a player has done a name change
  - added toggleable minimap button
- - added option to limit the number of mob tooltip lines to 30; ClassicAPI uncaps the number of lines a tooltip can display, so this option can be useful to prevent the mob's tooltip from taking up the way too much space
+ - added slider for the number of mob tooltips ranging from 30 to 80 lines; ClassicAPI uncaps the number of lines a tooltip can display, so this option can be useful to prevent the mob's tooltip from taking up the way too much space
  - multiple other miscellaneous/under the hood/too minor to list changes
  - [**pfUI**](https://github.com/brues-code/pfUI) support
 
@@ -47,16 +47,15 @@ Enhanced version: Drakensangs
 
 ## 📸 **Screenshots**
 
-<img width="427" height="893" alt="MI2T3" src="https://github.com/user-attachments/assets/e6d24020-61b2-4ddd-a307-ea87b8fab549" />
-<img width="388" height="691" alt="MI2T2" src="https://github.com/user-attachments/assets/d9273d8c-653a-430b-a1db-44c35501ae12" />
-<img width="448" height="756" alt="MI2T1" src="https://github.com/user-attachments/assets/6e2d54ac-7b20-41ea-b0a1-f8c813810b0d" />
-<img width="376" height="541" alt="MI2T6" src="https://github.com/user-attachments/assets/c1638c24-6f9e-4dda-9699-e8b29278d6e1" />
-<img width="461" height="1295" alt="MI2T5" src="https://github.com/user-attachments/assets/789fb042-25e7-485a-b30e-43d827d0b009" />
-<img width="407" height="752" alt="MI2T4" src="https://github.com/user-attachments/assets/c5b73de5-c44f-40d3-9fe1-6d2563f8524e" />
-<img width="589" height="1307" alt="MI2T" src="https://github.com/user-attachments/assets/57c8a6c6-ff15-4dbd-bae9-217e4e24c38b" />
-<img width="760" height="833" alt="MI2UI1" src="https://github.com/user-attachments/assets/b584d8e1-5e29-4b43-b8bd-6be56755c032" />
-<img width="745" height="834" alt="mi2optmenudatabase" src="https://github.com/user-attachments/assets/27eddd28-a79a-4596-8d9d-ce8c4fc53352" />
-<img width="739" height="833" alt="MI2UI3" src="https://github.com/user-attachments/assets/c9a34b39-822f-4b17-9340-5dcdb04f55fd" />
+<img width="429" height="893" alt="mi21" src="https://github.com/user-attachments/assets/3e04f61f-c997-4275-b3e1-ec5e942327d0" />
+<img width="378" height="681" alt="mi22" src="https://github.com/user-attachments/assets/866ed616-187e-4a66-84df-42519f1b69cc" />
+<img width="485" height="828" alt="mi23" src="https://github.com/user-attachments/assets/c8b3559f-0253-49a9-9338-eb07ca0c99ed" />
+<img width="372" height="534" alt="mi24" src="https://github.com/user-attachments/assets/f7eebe23-976d-4fe7-87d8-5fdcbb25386b" />
+<img width="459" height="1393" alt="mi25" src="https://github.com/user-attachments/assets/3c3330be-761a-4088-a021-88949fe7079d" />
+<img width="404" height="785" alt="mi26" src="https://github.com/user-attachments/assets/12068211-1538-4a48-8c91-295957e7b79b" />
+<img width="575" height="1394" alt="mi27" src="https://github.com/user-attachments/assets/a0329558-d533-40d1-aee8-ee0238862715" />
+<img width="1381" height="1091" alt="mi28" src="https://github.com/user-attachments/assets/84dda6fc-4eb8-49d4-a290-9d48df1658de" />
+<img width="1381" height="1089" alt="mi29" src="https://github.com/user-attachments/assets/1e642e30-11d1-4316-bdf0-8fda51b29d39" />
+<img width="1380" height="1085" alt="mi291" src="https://github.com/user-attachments/assets/5cb747a9-7cae-4998-977e-bcdf4568ba59" />
 <img width="1458" height="913" alt="MI2B" src="https://github.com/user-attachments/assets/3a7ee28e-8dc8-4e10-8c9e-d3bb9646a028" />
-<img width="746" height="832" alt="MI2UI4PFUI" src="https://github.com/user-attachments/assets/cb4a071c-a02f-4a59-a2d4-035cbe0ee3b9" />
 
