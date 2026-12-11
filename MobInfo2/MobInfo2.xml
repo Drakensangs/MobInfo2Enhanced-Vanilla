@@ -1,0 +1,84 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/">
+	<!-- Load order matters: each file may use what the files before it define. -->
+	<Script file="MobInfo2.lua" />
+	<Script file="MI2_IDLoader.lua" />
+	<Script file="MI2_Import.lua" />
+	<Script file="MI2_Health.lua" />
+	<Script file="MI2_Tooltip.lua" />
+	<Script file="MI2_Slash.lua" />
+	<Script file="MI2_Search.lua" />
+	<Script file="MI2_Options.lua" />
+	<Script file="MI2_Events.lua" />
+
+	<!-- Receives all game events (see MI2_Events.lua). -->
+	<Frame name="MI2_MobInfoFrame">
+		<Scripts>
+			<OnLoad>
+				if C_Item then MI2_OnLoad(this) end
+			</OnLoad>
+			<OnEvent>
+				if C_Item then MI2_OnEvent(event) end
+			</OnEvent>
+		</Scripts>
+	</Frame>
+
+	<!-- Health and mana numbers on the target frame (see MI2_Health.lua). -->
+	<Frame name="MI2_MobHealthFrame" frameStrata="LOW" parent="TargetFrame">
+		<Size> <AbsDimension x="128" y="32"/> </Size>
+		<Anchors> <Anchor point="TOP"/> </Anchors>
+		<Layers>
+			<Layer level="ARTWORK">
+				<FontString name="MI2_MobHealthText" inherits="GameFontNormalSmall">
+					<Anchors> <Anchor point="TOP"/> </Anchors>
+					<Color r="1.0" g="1.0" b="1.0"/>
+				</FontString>
+				<FontString name="MI2_MobManaText" inherits="GameFontNormalSmall">
+					<Anchors> <Anchor point="TOP"/> </Anchors>
+					<Color r="1.0" g="1.0" b="1.0"/>
+				</FontString>
+			</Layer>
+		</Layers>
+	</Frame>
+
+	<!-- Minimap button: left click opens the options, right button drags it. -->
+	<Frame name="MI2_MinimapButtonFrame" parent="Minimap" hidden="true" frameStrata="MEDIUM">
+		<Size><AbsDimension x="33" y="33"/></Size>
+		<Anchors>
+			<Anchor point="CENTER" relativeTo="Minimap" relativePoint="CENTER">
+				<Offset><AbsDimension x="-57" y="-57"/></Offset>
+			</Anchor>
+		</Anchors>
+		<Frames>
+			<Button name="MI2_MinimapButton" enableMouse="true">
+				<HighlightTexture alphaMode="ADD" file="Interface\Buttons\ButtonHilight-Round"/>
+				<Size><AbsDimension x="33" y="33"/></Size>
+				<Anchors><Anchor point="TOPLEFT"/></Anchors>
+				<Layers>
+					<Layer level="BACKGROUND">
+						<Texture name="$parentIcon" file="Interface\Icons\INV_MISC_HEAD_GNOLL_01">
+							<Size><AbsDimension x="19" y="19"/></Size>
+							<Anchors>
+								<Anchor point="CENTER">
+									<Offset><AbsDimension x="-1" y="2"/></Offset>
+								</Anchor>
+							</Anchors>
+							<TexCoords left="0.075" right="0.925" top="0.075" bottom="0.925"/>
+						</Texture>
+					</Layer>
+					<Layer level="OVERLAY">
+						<Texture name="$parentBorder" file="Interface\Minimap\MiniMap-TrackingBorder">
+							<Size><AbsDimension x="52" y="52"/></Size>
+							<Anchors><Anchor point="TOPLEFT"/></Anchors>
+						</Texture>
+					</Layer>
+				</Layers>
+				<Scripts>
+					<OnMouseDown>if C_Item then MI2_MinimapButton_OnMouseDown(arg1) end</OnMouseDown>
+					<OnMouseUp>if C_Item then MI2_MinimapButton_OnMouseUp(arg1) end</OnMouseUp>
+					<OnEnter>if C_Item then MI2_MinimapButton_OnEnter() end</OnEnter>
+					<OnLeave>if C_Item then MI2_MinimapButton_OnLeave() end</OnLeave>
+				</Scripts>
+			</Button>
+		</Frames>
+	</Frame>
+</Ui>
