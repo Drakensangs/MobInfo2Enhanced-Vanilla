@@ -50,8 +50,8 @@ Enhanced version: Drakensangs
 <img width="429" height="893" alt="mi21" src="https://github.com/user-attachments/assets/3e04f61f-c997-4275-b3e1-ec5e942327d0" />
 <img width="378" height="681" alt="mi22" src="https://github.com/user-attachments/assets/866ed616-187e-4a66-84df-42519f1b69cc" />
 <img width="485" height="828" alt="mi23" src="https://github.com/user-attachments/assets/c8b3559f-0253-49a9-9338-eb07ca0c99ed" />
-<img width="372" height="534" alt="mi24" src="https://github.com/user-attachments/assets/f7eebe23-976d-4fe7-87d8-5fdcbb25386b" />
 <img width="459" height="1393" alt="mi25" src="https://github.com/user-attachments/assets/3c3330be-761a-4088-a021-88949fe7079d" />
+<img width="372" height="534" alt="mi24" src="https://github.com/user-attachments/assets/f7eebe23-976d-4fe7-87d8-5fdcbb25386b" />
 <img width="404" height="785" alt="mi26" src="https://github.com/user-attachments/assets/12068211-1538-4a48-8c91-295957e7b79b" />
 <img width="575" height="1394" alt="mi27" src="https://github.com/user-attachments/assets/a0329558-d533-40d1-aee8-ee0238862715" />
 <img width="1381" height="1091" alt="mi28" src="https://github.com/user-attachments/assets/84dda6fc-4eb8-49d4-a290-9d48df1658de" />
